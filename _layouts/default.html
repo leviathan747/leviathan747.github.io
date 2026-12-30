@@ -2,7 +2,6 @@
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
     <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,maximum-scale=2">
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 {% seo %}
@@ -15,7 +14,6 @@
             <span class="nav-link-wrapper"><span class="phone-num">{{ site.phone }}</span></span><br>
             <span class="nav-link-wrapper"><a class="nav-link" href="mailto:{{ site.email }}">{{site.email}}</a></span><br>
             <span class="nav-link-wrapper"><a class="nav-link" href="{{ site.resume-link }}">resume</a></span>
-            <span class="nav-link-wrapper"><a class="nav-link" href="{{ site.github-link }}">Github</a></span>
             <span class="nav-link-wrapper"><a class="nav-link" href="{{ site.linkedin-link }}">LinkedIn</a></span>
           </p>
           <h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1>
@@ -33,7 +31,7 @@
     <div id="footer_wrap" class="outer">
       <footer class="inner">
         <p class="footer-text">
-          &#x24B8; Copyright 2022 Levi Starrett. Last modified on March 29, 2022.
+          &#x24B8; Copyright {{ site.time | date: "%Y" }} Levi Starrett. Last modified on {{ site.time | date: "%B %-d, %Y" }}.
           <a href="{{ site.github.repository_url }}">View on GitHub</a>.
         </p>
       </footer>
